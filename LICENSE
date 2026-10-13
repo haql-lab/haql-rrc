@@ -1,0 +1,54 @@
+RRC QC filing tool — Proprietary License
+Copyright (c) 2026 haql
+
+All rights reserved.
+
+NOTICE: haql-rrc is proprietary software. It depends on the haql-qc package,
+which is also proprietary; running either requires a license key issued by the
+Licensor, and the restrictions in Section 2 apply to the source as well as the
+binary.
+
+------------------------------------------------------------------------------
+
+1. GRANT OF RIGHTS
+
+Subject to the terms below, the Licensor grants you a limited,
+non-exclusive, non-transferable, revocable right to use haql-rrc (the
+"Software") solely for your own internal business operations. No other
+rights are granted.
+
+2. RESTRICTIONS
+
+You may not:
+  a) distribute, sublicense, or make the Software available to any third party
+     as a hosted service or otherwise, without the Licensor's prior written
+     consent;
+  b) remove, alter, or obscure any proprietary notices or license tokens;
+  c) use the Software to provide consulting or data-processing services to
+     third parties without a separate field-specific work agreement;
+  d) circumvent or attempt to circumvent the license verification;
+  e) resell findings produced by the Software as a product without the
+     Licensor's prior written consent.
+
+3. DISCLAIMER OF WARRANTY
+
+The Software is provided "as is", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose, and non-infringement.
+
+4. LIMITATION OF LIABILITY
+
+The Software does not generate regulator-specific filings and is not legal,
+accounting, or regulatory advice. The Licensor shall not be liable for any
+claim, damages, or other liability arising from use of the Software, including
+missed RRC deadlines or incorrect filings. The Operator remains solely
+responsible for the correctness and timeliness of its own filings.
+
+5. TERMINATION
+
+This license terminates automatically if you breach any term, or upon expiry
+of the signed license token.
+
+6. GOVERNING LAW
+
+This license is governed by the laws of the State of Texas.

@@ -1,0 +1,66 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "haql-rrc"
+description = "RRC filing QC for Texas oil and gas. Deterministic checks on production exports before they are filed, plus a deadline and fine-exposure clock. Offline, no AI, findings traceable to the row."
+readme = "README.md"
+requires-python = ">=3.9"
+dynamic = ["version"]
+authors = [{ name = "haql" }]
+license = { file = "LICENSE" }
+keywords = ["oil", "gas", "texas", "rrc", "production", "filing", "data-quality"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "License :: Other/Proprietary License",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Financial and Insurance Industry",
+]
+
+[project.scripts]
+haql-rrc = "haql_rrc.cli:main"
+
+[project.urls]
+Homepage = "https://no1mlengineer.github.io/"
+Issues = "mailto:no1mlengineer234@gmail.com"
+
+[tool.hatch.version]
+path = "haql_rrc/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["haql_rrc"]
+
+[dependencies]
+haql-qc = ">=0.4.1"
+
+[project.optional-dependencies]
+xlsx = ["openpyxl>=3.1.0"]
+dev = [
+    "pytest>=8.2.0",
+    "ruff>=0.6.0",
+    "mypy>=1.10.0",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.mypy]
+python_version = "3.9"
+warn_redundant_casts = true
+warn_unused_ignores = true
+strict = false
+mypy_path = "../volve-qc"
+
+[[tool.mypy.overrides]]
+module = "haql_qc.*"
+ignore_errors = true
