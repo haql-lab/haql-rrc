@@ -8,7 +8,7 @@ description = "RRC filing QC for Texas oil and gas. Deterministic checks on prod
 readme = "README.md"
 requires-python = ">=3.9"
 dynamic = ["version"]
-authors = [{ name = "haql" }]
+authors = [{ name = "haql", url = "https://github.com/haql-lab" }]
 license = { file = "LICENSE" }
 keywords = ["oil", "gas", "texas", "rrc", "production", "filing", "data-quality"]
 classifiers = [
@@ -18,7 +18,7 @@ classifiers = [
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
-  "License :: Other/Proprietary License",
+  "License :: OSI Approved :: MIT License",
   "Intended Audience :: Science/Research",
   "Intended Audience :: Financial and Insurance Industry",
 ]
@@ -27,8 +27,9 @@ classifiers = [
 haql-rrc = "haql_rrc.cli:main"
 
 [project.urls]
-Homepage = "https://no1mlengineer.github.io/"
-Issues = "mailto:no1mlengineer234@gmail.com"
+Homepage = "https://github.com/haql-lab/haql-rrc"
+Repository = "https://github.com/haql-lab/haql-rrc"
+Issues = "https://github.com/haql-lab/haql-rrc/issues"
 
 [tool.hatch.version]
 path = "haql_rrc/_version.py"
@@ -37,7 +38,7 @@ path = "haql_rrc/_version.py"
 packages = ["haql_rrc"]
 
 [dependencies]
-haql-qc = ">=0.4.1"
+haql-qc = ">=0.5.0"
 
 [project.optional-dependencies]
 xlsx = ["openpyxl>=3.1.0"]
